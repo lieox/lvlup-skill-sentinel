@@ -10,7 +10,7 @@ from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone
 from typing import Any, Optional
 
-USER_AGENT = "skill-sentinel/0.1 (+https://github.com/lieox/skill-sentinel)"
+USER_AGENT = "skill-sentinel/0.1 (+https://github.com/lieox/lvlup-skill-sentinel)"
 HTTP_TIMEOUT = 20
 
 

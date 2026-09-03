@@ -35,7 +35,7 @@ vets them.
 ## Install
 
 ```
-git clone https://github.com/lieox/skill-sentinel ~/.claude/skills/skill-sentinel
+git clone https://github.com/lieox/lvlup-skill-sentinel ~/.claude/skills/skill-sentinel
 ```
 
 Then in Claude Code, ask it to "find me a skill for X" or "is this skill safe", and the skill
