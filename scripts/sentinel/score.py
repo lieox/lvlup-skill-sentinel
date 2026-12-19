@@ -52,7 +52,8 @@ def score_candidate(c: Candidate) -> Candidate:
     # Maintenance (max 10)
     if c.license:
         pts += 5; reasons.append(f"license {c.license}")
-    if not c.archived and (days_since(c.last_updated) or 999) <= 180:
+    age = days_since(c.last_updated)
+    if not c.archived and age is not None and age <= 180:
         pts += 5
 
     # Safety prior-art (max 15)
